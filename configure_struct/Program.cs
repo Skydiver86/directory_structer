@@ -91,6 +91,14 @@ class Program
         };
 
 
+        string driveLetter = "F"; // Geben Sie hier den Laufwerksbuchstaben ein, den Sie überprüfen möchten
+
+        DriveInfo driveInfo = new DriveInfo(driveLetter);
+
+        if (driveInfo.IsReady)
+        {
+
+
             Console.WriteLine("Welche Projektnummer soll gesucht werden:");
             int projectNumber = int.Parse(Console.ReadLine());
 
@@ -183,6 +191,7 @@ class Program
                             Console.WriteLine("Ein Fehler ist aufgetreten: " + ex.Message);
                         }
                     }
+
 
                     static string[] SearchForZapFiles(string directoryPath, string searchPattern)
                     {
@@ -288,8 +297,8 @@ class Program
                                                 {                                                  
                                                     string altFolderPath = Path.Combine(subFolderPath, "ALT");
                                                     Directory.CreateDirectory(altFolderPath);
-                                                    string copyPath = subFolderPath + "\\";                                     //!!!!!!!!!!!!!!!!!!!!CopyPath!!!!!!!!!!!!!!!!
-                                                   // Console.WriteLine("Der angegebene Kopierpfad lautet: "+ copyPath);
+                                                    string copyPath = subFolderPath + "\\";                                     
+                                                   // Console.WriteLine("Der angegebene Kopierpfad lautet: "+ copyPath);  ////////////////////////////////////////////////////////
                                                 }
                                             }
                                         }
@@ -325,13 +334,16 @@ class Program
                     }               
 
                 }
-            }
+            }    
+         }
 
-              
+        else
+        {
+            Console.WriteLine($"Das Laufwerk {driveLetter} ist nicht verfügbar. \n Bitte mit Laempenetz verbinden");
+        }
 
-        //Console.WriteLine("\nPress any key to continue...");
-        //Console.ReadKey();
     }
+
 
 }
 
