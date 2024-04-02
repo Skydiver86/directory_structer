@@ -50,6 +50,8 @@ class Program
             Tuple.Create(113500, 113999),
             Tuple.Create(114000, 114499),
             Tuple.Create(114500, 114999),
+            Tuple.Create(115000, 115499),
+            Tuple.Create(115500, 115999),
             Tuple.Create(1250, 1499),
             Tuple.Create(1500, 1749),
             Tuple.Create(1750, 1999),
