@@ -91,7 +91,7 @@ class Program
         };
 
 
-        string driveLetter = "F"; // Geben Sie hier den Laufwerksbuchstaben ein, den Sie überprüfen möchten
+        string driveLetter = "W"; // Geben Sie hier den Laufwerksbuchstaben ein, den Sie überprüfen möchten
 
         DriveInfo driveInfo = new DriveInfo(driveLetter);
 
