@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("configure_struct")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9a042e835661b7e3ee6fb3913eb50cfd4956813")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+093e3f001230191b96415a1ba5e65a4e495f2b2b")]
 [assembly: System.Reflection.AssemblyProductAttribute("configure_struct")]
 [assembly: System.Reflection.AssemblyTitleAttribute("configure_struct")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

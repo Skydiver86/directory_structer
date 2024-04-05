@@ -99,8 +99,6 @@ class Program
 
         if (driveInfo.IsReady)
         {
-
-
             Console.WriteLine("Welche Projektnummer soll gesucht werden:");
             int projectNumber = int.Parse(Console.ReadLine());
 
@@ -109,28 +107,20 @@ class Program
             {
                 if (projectNumber >= range.Item1 && projectNumber <= range.Item2)
                 {
-                   // Console.WriteLine($"Project number {projectNumber} is in the range {range.Item1}-{range.Item2}");
                     string openPath = $"{range.Item1}-{range.Item2}";
                     string endPath = Path.Combine(folderPath, openPath);
-                    //Console.WriteLine(endPath);
-
                     string searchValue = projectNumber.ToString() ;
                     string absolutePath = FindFolderByMatch(endPath, searchValue);
                     string spsPath = Path.Combine(absolutePath);
-
-
+                  ///////  string toCopy = FindFolderByMatch("copyPath", "");           ////////////////////////////////////////////////////////////////
+                  //////  Console.WriteLine("Das ist jetzt endlich der Pfad? :   " + toCopy);
 
                     if (!string.IsNullOrEmpty(absolutePath))
                     {
-                        //Console.WriteLine($"Found folder with match '{searchValue}' at: {absolutePath}");
-
-                        //Console.WriteLine(spsPath);
-
-
                         string folderSearchPath = spsPath;
 
                         // Array von Suchmustern für verschiedene Versionen
-                        string[] searchPatterns = { "*.zap15_1", "*.zap16", "*.zap17", "*.zap18", "*.zap19" };
+                        string[] searchPatterns = { "*.zap13","*.zap14","*.zap15_1", "*.zap16", "*.zap17", "*.zap18", "*.zap19" };
 
                         // Aufruf der Methode zum Durchsuchen des Verzeichnisses mit jedem Suchmuster
                         List<string> zapFiles = new List<string>();
@@ -254,12 +244,10 @@ class Program
                                                 {
                                                     // Den ausgewählten Ordner festlegen
                                                     selectedFolder = userInput;
-
                                                 }
                                                 else
                                                 {
-                                                    Console.WriteLine("Ungültige Eingabe.");                                            
-
+                                                    Console.WriteLine("Ungültige Eingabe.");                                          
                                                 }
                                             }
                                             else
@@ -271,7 +259,6 @@ class Program
                                         {
                                             Console.WriteLine("Das Verzeichnis existiert nicht: " + parentDirectoryPath);
                                         }
-
 
                                         Console.WriteLine("Name des neuen Verzeichniss:");
                                         string projektnummer = Console.ReadLine();
@@ -299,8 +286,7 @@ class Program
                                                 {                                                  
                                                     string altFolderPath = Path.Combine(subFolderPath, "ALT");
                                                     Directory.CreateDirectory(altFolderPath);
-                                                    string copyPath = subFolderPath + "\\";                                     
-                                                   // Console.WriteLine("Der angegebene Kopierpfad lautet: "+ copyPath);  ////////////////////////////////////////////////////////
+                                                    string copyPath = subFolderPath + "\\";     ///////////////////////////////////////////////////////////////////////////////////
                                                 }
                                             }
                                         }
@@ -325,7 +311,7 @@ class Program
                                     }
                                     return subfolder; // Rückgabe des gefundenen Ordnerpfads
                                 }
-                                
+                           
                             }
                     }    
                         catch (Exception ex)
